@@ -3,7 +3,7 @@
 Chatting on a [[GameServer]]
 * Private Tell from character A to character B (on same [[GameServer]] but should work across two [[MapServer]]s)
 * Team chat among up to N individuals. ( N -> maximum team size )
-* Local chat among players in a given radius on one [[MapServer]] (see also [[SceneGraph]] and [[SceneGraphQueries]])
+* Local chat among players in a given radius on one [[MapServer]] (see also [[Scene Graph]] and [[Scene Graph Queries]])
 * Broadcast chat among all players on one [[MapServer]].
 * Super Group chat among up to 75 individuals in one group.
 * Coalition chat among X number of Super Groups.
