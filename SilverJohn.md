@@ -1,0 +1,1 @@
+Bio: 40-some fossilized American -- No useful skills found. However, if there is cereal and milk, he can make his own breakfast, and can reliably tie his own shoes correctly 3 out of 7 tries.
