@@ -1,7 +1,7 @@
 ----
     Current contributors
 
-* [[Fork]]
+* Fork
 * [[ldilley]]
 * [[nemerle]]
 
