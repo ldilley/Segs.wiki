@@ -10,6 +10,6 @@
 
     Past contributors
 
-* SilverJohn
+* [[SilverJohn]]
 * [[Darawk]]
 * rz950
