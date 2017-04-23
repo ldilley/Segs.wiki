@@ -18,7 +18,7 @@ SERVER
 knows what to render.
 
 
-## Further breaking down of components .
+## Further breaking down of components
  
 ----
 
