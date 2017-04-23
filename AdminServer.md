@@ -1,0 +1,1 @@
+The [[AdminServer]] will handle authorized connections from standalone [[Administration Utilities]].
