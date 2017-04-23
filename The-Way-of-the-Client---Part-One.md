@@ -16,4 +16,4 @@
 * [[GameServer]] verifies that this client is expected/logged in.
   * If it isn't an error is sent to the client.
   * If the client is an expected one, it receives packets containing it's "*current characters*":/issues/show/17
-* At this point, client can either [[ClientScenario1CharacterCreation|Create a new character]], select a character and hit enter game, or remove existing character.
+* At this point, client can either [[Create a new character]], select a character and hit enter game, or remove existing character.
